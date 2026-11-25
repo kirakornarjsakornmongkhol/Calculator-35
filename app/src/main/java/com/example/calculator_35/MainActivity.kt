@@ -83,11 +83,11 @@ class MainActivity : AppCompatActivity() {
     private fun caculateResult() {
         if (current.isNotEmpty()) {
             secondNumber = current.toDouble()
-            when (operator) {
-                "+" -> result = firstNumber + secondNumber
-                "-" -> result = firstNumber - secondNumber
-                "*" -> result = firstNumber * secondNumber
-                "%" -> result = firstNumber % secondNumber
+            result = when (operator) {
+                "+" -> firstNumber + secondNumber
+                "-" ->  firstNumber - secondNumber
+                "*" ->  firstNumber * secondNumber
+                "%" ->  firstNumber % secondNumber
                 "/" -> if (secondNumber != 0.0) firstNumber / secondNumber else Double.NaN
                 else -> 0.0
             }
