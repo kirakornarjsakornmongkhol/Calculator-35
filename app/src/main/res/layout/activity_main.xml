@@ -250,10 +250,5 @@
                 android:backgroundTint="#FFFFFF"
                 />
         </LinearLayout>
-
     </LinearLayout>
-
-
-
-
 </LinearLayout>
